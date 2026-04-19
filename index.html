@@ -1,35 +1,124 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Flight Deals Finder</title>
   <style>
-    body { font-family: Arial; max-width: 700px; margin: 40px auto; }
-    h1 { color: #2c3e50; }
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #1f2d3d;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #666;
+      font-size: 18px;
+    }
+
+    .card {
+      background: #f7f9fc;
+      padding: 20px;
+      border-radius: 12px;
+      margin: 20px 0;
+    }
+
+    h2 {
+      margin-top: 30px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e1f5fe;
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #777;
+      text-align: center;
+    }
   </style>
 </head>
+
 <body>
-  <h1>Flight Deals Finder ✈️</h1>
-  <p>Mobile app for finding the cheapest flights from selected airports.</p>
 
-  The application provides travel inspiration and flight deals based on user-selected airports.
-  <h2>About</h2>
-<p>
-This app helps users discover affordable flight deals and redirects them to partner booking platforms.
+<header>
+  <h1>✈️ Flight Deals Finder</h1>
+  <p class="subtitle">
+    A mobile application for discovering the cheapest flight deals from multiple origin airports
+  </p>
+  <span class="badge">MVP in development</span>
+</header>
+
+<section class="card">
+  <h2>📌 About the Project</h2>
   <p>
-Users can select multiple origin airports and instantly find the best available flight deals.
-</p>
-  <p>
-The application redirects users to booking partners for flight reservations.
-</p>
-</p>
-  <h2>Features</h2>
+    Flight Deals Finder is a travel-focused mobile application that helps users find and compare the cheapest available flights from selected airports.
+    The app is designed to simplify travel planning by aggregating flight prices and presenting the best available deals in one place.
+  </p>
+</section>
+
+<section class="card">
+  <h2>🔍 Core Features</h2>
   <ul>
-    <li>Multi-origin search</li>
-    <li>Cheapest destinations</li>
-    <li>Price tracking (coming soon)</li>
+    <li>Multi-airport origin selection</li>
+    <li>Search for cheapest available flights</li>
+    <li>Compare prices across destinations</li>
+    <li>View best travel deals in real time</li>
+    <li>Save preferred routes (coming soon)</li>
   </ul>
+</section>
 
-  <p>Status: MVP in progress</p>
+<section class="card">
+  <h2>🎯 Purpose</h2>
+  <p>
+    The application is designed to provide travel inspiration and help users discover affordable flight options.
+    It focuses on improving the flight search experience by aggregating data from travel partners and presenting the most relevant deals.
+  </p>
+</section>
+
+<section class="card">
+  <h2>🔗 Affiliate Integration</h2>
+  <p>
+    The application may redirect users to trusted booking partners to complete flight reservations.
+    This ensures up-to-date pricing and availability.
+  </p>
+</section>
+
+<section class="card">
+  <h2>📱 Status</h2>
+  <ul>
+    <li>Project type: Mobile application (Kotlin Multiplatform)</li>
+    <li>Stage: MVP / early development</li>
+    <li>Goal: Flight price comparison and deal discovery tool</li>
+  </ul>
+</section>
+
+<footer>
+  © Flight Deals Finder • Built for travel discovery
+</footer>
+
 </body>
 </html>
