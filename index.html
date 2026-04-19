@@ -1,124 +1,213 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Flight Deals Finder</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.6;
-      color: #1f2d3d;
-    }
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Flight Deals Finder</title>
 
-    header {
-      text-align: center;
-      margin-bottom: 40px;
-    }
+<style>
+  :root {
+    --bg: #0b0f17;
+    --card: #121a2a;
+    --text: #e6edf3;
+    --muted: #9aa4b2;
+    --accent: #4f9cff;
+    --accent2: #7c5cff;
+  }
 
-    h1 {
-      font-size: 36px;
-      margin-bottom: 10px;
-    }
+  * {
+    box-sizing: border-box;
+  }
 
-    .subtitle {
-      color: #666;
-      font-size: 18px;
-    }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial;
+    background: radial-gradient(circle at top, #111a2e, var(--bg));
+    color: var(--text);
+  }
 
-    .card {
-      background: #f7f9fc;
-      padding: 20px;
-      border-radius: 12px;
-      margin: 20px 0;
-    }
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+  }
 
-    h2 {
-      margin-top: 30px;
-    }
+  header {
+    text-align: center;
+    margin-bottom: 50px;
+  }
 
-    ul {
-      padding-left: 20px;
-    }
+  h1 {
+    font-size: 44px;
+    margin: 0;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
 
-    .badge {
-      display: inline-block;
-      background: #e1f5fe;
-      padding: 5px 10px;
-      border-radius: 8px;
-      font-size: 12px;
-      margin-top: 10px;
-    }
+  .subtitle {
+    color: var(--muted);
+    font-size: 18px;
+    margin-top: 10px;
+  }
 
-    footer {
-      margin-top: 40px;
-      font-size: 14px;
-      color: #777;
-      text-align: center;
-    }
-  </style>
+  .badge {
+    margin-top: 15px;
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(79,156,255,0.15);
+    color: var(--accent);
+    font-size: 12px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    background: linear-gradient(145deg, #121a2a, #0e1524);
+    padding: 22px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: 0.25s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(79,156,255,0.4);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  }
+
+  h2 {
+    font-size: 18px;
+    margin-top: 0;
+    color: #ffffff;
+  }
+
+  p, li {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  ul {
+    padding-left: 18px;
+  }
+
+  .hero {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .cta {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+  }
+
+  .footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 12px;
+    color: #6b7280;
+  }
+
+  .glow {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: var(--accent);
+    filter: blur(140px);
+    opacity: 0.15;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+  }
+</style>
 </head>
 
 <body>
 
+<div class="glow"></div>
+
+<div class="container">
+
 <header>
-  <h1>✈️ Flight Deals Finder</h1>
+  <h1>Flight Deals Finder ✈️</h1>
   <p class="subtitle">
-    A mobile application for discovering the cheapest flight deals from multiple origin airports
+    Discover the cheapest flights from multiple airports in one place
   </p>
-  <span class="badge">MVP in development</span>
+  <div class="badge">MVP • Travel Discovery App</div>
 </header>
 
-<section class="card">
-  <h2>📌 About the Project</h2>
-  <p>
-    Flight Deals Finder is a travel-focused mobile application that helps users find and compare the cheapest available flights from selected airports.
-    The app is designed to simplify travel planning by aggregating flight prices and presenting the best available deals in one place.
-  </p>
-</section>
+<div class="hero">
+  <a class="cta" href="#">Explore Flight Deals</a>
+</div>
 
-<section class="card">
-  <h2>🔍 Core Features</h2>
-  <ul>
-    <li>Multi-airport origin selection</li>
-    <li>Search for cheapest available flights</li>
-    <li>Compare prices across destinations</li>
-    <li>View best travel deals in real time</li>
-    <li>Save preferred routes (coming soon)</li>
-  </ul>
-</section>
+<div class="grid">
 
-<section class="card">
-  <h2>🎯 Purpose</h2>
-  <p>
-    The application is designed to provide travel inspiration and help users discover affordable flight options.
-    It focuses on improving the flight search experience by aggregating data from travel partners and presenting the most relevant deals.
-  </p>
-</section>
+  <div class="card">
+    <h2>🔍 Smart Multi-Origin Search</h2>
+    <p>
+      Select multiple departure airports and instantly compare the cheapest available flights.
+    </p>
+  </div>
 
-<section class="card">
-  <h2>🔗 Affiliate Integration</h2>
-  <p>
-    The application may redirect users to trusted booking partners to complete flight reservations.
-    This ensures up-to-date pricing and availability.
-  </p>
-</section>
+  <div class="card">
+    <h2>💸 Best Price Discovery</h2>
+    <p>
+      Automatically highlights the lowest-priced destinations across selected routes.
+    </p>
+  </div>
 
-<section class="card">
-  <h2>📱 Status</h2>
-  <ul>
-    <li>Project type: Mobile application (Kotlin Multiplatform)</li>
-    <li>Stage: MVP / early development</li>
-    <li>Goal: Flight price comparison and deal discovery tool</li>
-  </ul>
-</section>
+  <div class="card">
+    <h2>📊 Deal Comparison</h2>
+    <p>
+      Compare flight prices across different dates and destinations in one view.
+    </p>
+  </div>
 
-<footer>
-  © Flight Deals Finder • Built for travel discovery
-</footer>
+  <div class="card">
+    <h2>🔔 Price Tracking (coming soon)</h2>
+    <p>
+      Track flight price changes and get notified when deals drop.
+    </p>
+  </div>
+
+</div>
+
+<div class="grid" style="margin-top: 20px;">
+
+  <div class="card">
+    <h2>🎯 About</h2>
+    <p>
+      A mobile-first travel application designed to simplify flight search and discovery by aggregating offers from trusted travel partners.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🔗 Affiliate Model</h2>
+    <p>
+      Users may be redirected to booking partners to complete reservations with up-to-date pricing.
+    </p>
+  </div>
+
+</div>
+
+<div class="footer">
+  Built as a Kotlin Multiplatform travel project • Flight Deals Finder
+</div>
+
+</div>
 
 </body>
 </html>
